@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @D0oMeE
-- 👀 I’m interested in Marine Biology and recently found an interest in coding with python
+- 👀 I’m interested in Marine Molecular/Micro Biology and recently found an interest in coding and Artificial Intelligence
 - 🌱 I’m currently learning how to code :/
 - 📫 How to reach me @domthedentist on discord
 
